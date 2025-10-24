@@ -1,0 +1,133 @@
+{
+  "hotels": {
+    "hotels": [
+      {
+        "code": 4567,
+        "name": "Hotel Luna Park & Spa",
+        "categoryCode": "3EST",
+        "categoryName": "3 STARS",
+        "destinationCode": "BCN",
+        "destinationName": "Barcelona",
+        "zoneCode": 35,
+        "zoneName": "Malgrat de Mar",
+        "latitude": 41.63837,
+        "longitude": 2.71972,
+        "description": {
+          "content": "The Hotel Luna Park & Spa is a peaceful retreat located near the beach and close to shops and restaurants. Guests can enjoy a wide range of facilities, including swimming pools, a wellness spa, and daily entertainment programs."
+        },
+        "address": "Av. Cristòfor Colom, 12, Malgrat de Mar",
+        "postalCode": "08380",
+        "city": "Barcelona",
+        "email": "info@lunahotels.com",
+        "phones": [
+          {
+            "phoneNumber": "+34937654120",
+            "phoneType": "PHONEBOOKING"
+          }
+        ],
+        "images": [
+          {
+            "path": "https://photos.hotelbeds.com/giata/00/003456/003456a_hb_a_001.jpg",
+            "type": "GEN",
+            "order": 1
+          },
+          {
+            "path": "https://photos.hotelbeds.com/giata/00/003456/003456a_hb_b_002.jpg",
+            "type": "ROOM",
+            "order": 2
+          }
+        ],
+        "facilities": [
+          { "code": "P", "description": "Outdoor Pool" },
+          { "code": "GYM", "description": "Fitness Center" },
+          { "code": "WIFI", "description": "Free Wi-Fi" },
+          { "code": "SPA", "description": "Spa and Wellness Center" }
+        ],
+        "rooms": [
+          {
+            "code": "DBL.ST",
+            "name": "Double Standard",
+            "rates": [
+              {
+                "rateKey": "2025-07-10|2025-07-12|W|1|DBL.ST|RO|NRF",
+                "rateClass": "NOR",
+                "rateType": "BOOKABLE",
+                "net": "180.00",
+                "sellingRate": "200.00",
+                "currency": "EUR",
+                "paymentType": "AT_WEB",
+                "boardCode": "RO",
+                "boardName": "Room Only",
+                "cancellationPolicies": [
+                  {
+                    "amount": "180.00",
+                    "from": "2025-07-05T23:59:00Z"
+                  }
+                ]
+              },
+              {
+                "rateKey": "2025-07-10|2025-07-12|W|1|DBL.ST|BB|RF",
+                "rateClass": "REF",
+                "rateType": "BOOKABLE",
+                "net": "210.00",
+                "sellingRate": "230.00",
+                "currency": "EUR",
+                "paymentType": "AT_WEB",
+                "boardCode": "BB",
+                "boardName": "Bed & Breakfast",
+                "cancellationPolicies": [
+                  {
+                    "amount": "0.00",
+                    "from": "2025-07-09T23:59:00Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "TPL.SU",
+            "name": "Triple Superior",
+            "rates": [
+              {
+                "rateKey": "2025-07-10|2025-07-12|W|1|TPL.SU|HB|NRF",
+                "rateClass": "NOR",
+                "rateType": "BOOKABLE",
+                "net": "300.00",
+                "sellingRate": "340.00",
+                "currency": "EUR",
+                "paymentType": "AT_HOTEL",
+                "boardCode": "HB",
+                "boardName": "Half Board",
+                "cancellationPolicies": [
+                  {
+                    "amount": "300.00",
+                    "from": "2025-07-06T23:59:00Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "segments": [
+          { "code": 1, "name": "Beach hotel" },
+          { "code": 9, "name": "Family" },
+          { "code": 17, "name": "Wellness" }
+        ],
+        "interestPoints": [
+          { "poiName": "Beach", "distance": "200" },
+          { "poiName": "City center", "distance": "500" },
+          { "poiName": "Train station", "distance": "800" }
+        ],
+        "ranking": 8.5,
+        "accommodationType": "HOTEL"
+      }
+    ]
+  },
+  "auditData": {
+    "processTime": "12",
+    "timestamp": "2025-10-24T13:20:30Z",
+    "requestHost": "127.0.0.1",
+    "serverId": "api-hotelbeds-01",
+    "environment": "test"
+  }
+}
